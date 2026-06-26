@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iframe 테스트</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: sans-serif; background: #f0f0f0; }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 12px 20px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .container {
+      display: flex;
+      height: calc(100vh - 48px);
+    }
+    .panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      border-right: 2px solid #ccc;
+    }
+    .panel:last-child { border-right: none; }
+    .panel-title {
+      background: #555;
+      color: #fff;
+      padding: 8px 14px;
+      font-size: 13px;
+    }
+    iframe {
+      flex: 1;
+      border: none;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>iframe 테스트</header>
+  <div class="container">
+    <div class="panel">
+      <div class="panel-title">cherrypot.net — 분수 덧셈/뺄셈</div>
+      <iframe src="https://www.cherrypot.net/fraction-add-sub/" allowfullscreen></iframe>
+    </div>
+    <div class="panel">
+      <div class="panel-title">lms.readclass.kr — 학습</div>
+      <iframe src="https://lms.readclass.kr/learn" allowfullscreen></iframe>
+    </div>
+  </div>
+</body>
+</html>
